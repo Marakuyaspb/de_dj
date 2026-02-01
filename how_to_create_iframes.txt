@@ -1,0 +1,9 @@
+# Basic usage
+python3 create_iframes.py "https://your-webapp-url.com"
+
+# Headless mode 
+python create_iframes.py "https://your-webapp-url.com" --headless
+
+# With clipboard support 
+pip install pyperclip
+python create_iframes.py "https://your-webapp-url.com"
